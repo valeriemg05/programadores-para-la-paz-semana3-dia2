@@ -1,0 +1,12 @@
+{
+  "name": "programadores-para-la-paz-semana3-dia2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "evaluar-informacion.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,15 +1,14 @@
 Reflexión sobre procesos comunitarios – Semana 3 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Valery Tatiana Masmela Gutierrez
+Fecha: 01/05/2026
+Nombre de la rama: valery_masmela
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
 ¿Por qué es importante que una comunidad tenga criterios claros y repetibles para revisar información, evaluar propuestas o tomar decisiones?
 
 En tu respuesta menciona al menos dos de estas ideas:
-
 - transparencia
 - confianza comunitaria
 - participación ciudadana
@@ -19,3 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+Es de vital importancia que una comunidad establezca criterios claros y repetibles porque garantizan la transparencia en cada decisión que se toma, asegurando que todos los miembros sean evaluados bajo las mismas reglas compartidas. Esto no solo promueve una mayor participación ciudadana, sino que al evaluar las propuestas de forma objetiva, se fortalece la confianza comunitaria y se minimizan las disputas. Además, aplicar estos estándares de manera constante facilita la prevención de desinformación y fomenta una sólida responsabilidad digital entre todos los ciudadanos.

@@ -1,47 +1,37 @@
 Conceptos básicos de funciones – Semana 3 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Valery Tatiana Masmela Gutierrez
+Fecha: 01/05/2026
+Nombre de la rama: valery_masmela
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una función en JavaScript?
-
-Respuesta:
+Respuesta: Es un bloque de código empaquetado que realiza una tarea específica y que puede ser utilizado (llamado) múltiples veces en el programa.
 
 2. ¿Para qué sirve organizar instrucciones dentro de una función?
-
-Respuesta:
+Respuesta: Sirve para mantener el código ordenado, evitar repetir las mismas líneas de código varias veces y facilitar la corrección de errores.
 
 3. ¿Qué significa entrada en una función?
-
-Respuesta:
+Respuesta: Son los datos o valores (parámetros) que le entregamos a la función para que trabaje con ellos.
 
 4. ¿Qué significa proceso en una función?
-
-Respuesta:
+Respuesta: Son los pasos lógicos, cálculos o condicionales (el código interno) que la función ejecuta usando las entradas que recibió.
 
 5. ¿Qué significa salida en una función?
-
-Respuesta:
+Respuesta: Es el resultado final que la función nos devuelve (usualmente con "return") después de haber terminado su proceso.
 
 6. ¿Qué hace return en una función?
-
-Respuesta:
+Respuesta: Detiene la ejecución de la función y devuelve un valor específico al lugar donde la función fue llamada.
 
 7. ¿Qué hace el comando npm init -y?
-
-Respuesta:
+Respuesta: Inicializa un nuevo proyecto de Node.js creando automáticamente un archivo de configuración por defecto.
 
 8. ¿Qué archivo se crea al ejecutar npm init -y?
-
-Respuesta:
+Respuesta: Se crea el archivo "package.json".
 
 9. ¿Por qué una función puede ayudar a repetir una decisión sin escribir todo de nuevo?
-
-Respuesta:
+Respuesta: Porque la lógica de la decisión (el "if") se guarda dentro de la función, y solo tenemos que llamarla pasándole diferentes parámetros de entrada para obtener resultados distintos sin reescribir el "if".
 
 10. ¿Cómo se relaciona una función con un proceso comunitario claro?
-
-Respuesta:
+Respuesta: Se relacionan en que ambos establecen pasos estandarizados y reglas claras (el proceso de la función) para recibir ideas o información (entradas) y entregar siempre resultados transparentes y justos (salidas).

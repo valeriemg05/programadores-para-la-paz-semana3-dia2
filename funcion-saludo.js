@@ -3,5 +3,5 @@ function saludarComunidad(nombreComunidad) {
     console.log("Hoy seguimos aprendiendo JavaScript paso a paso.")
   }
   
-  saludarComunidad("Programadores para la Paz")
+  saludarComunidad("Desarrolladores Estrella")
   
